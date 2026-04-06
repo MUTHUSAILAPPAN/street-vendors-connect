@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "78001991288",
+    "project_id": "street-vendors-connect",
+    "storage_bucket": "street-vendors-connect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78001991288:android:4f5cc3e114cf7de2e9c78d",
+        "android_client_info": {
+          "package_name": "com.example.street_vendors_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgxMeWR6EQrq8_YtRNmV72QVemeOIRZC8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
